@@ -65,7 +65,9 @@ Then another opportunity came up, one I didn't plan for, didn't expect, and init
 
 I'd been learning about this space for years without meaning to, while building GEODHA. Now the stars are somewhat aligned for me to build something here, and with real confidence. I've spoken to so, so many people across the space, understood the pain points first-hand, and identified the key players willing to invest and create demand for technology.
 
-At a material recovery facility, where dry waste is sorted so it can be recycled, people pick items by hand off a fast-moving conveyor, shift after shift. It's hard, repetitive work, and sharp or contaminated items mean injuries are a real risk. Whatever isn't picked in time loses its value, and much of it ends up burned as fuel or sent to landfill. The robot arms that could help are mostly imported and priced for large factories, far beyond what most Indian facilities can afford.
+At a material recovery facility, where dry waste is sorted so it can be recycled, people pick items by hand off a fast-moving conveyor, shift after shift. It's hard, repetitive work, and sharp or contaminated items mean injuries are a real risk. Whatever isn't picked in time loses its value. Without MRFs and sorting most waste ends up burned or sent to the landfill. \
+\
+What robotics and automation can unlock, is for waste pickers to work on higher value secondary sorting (for example between different grades of plastic) instead of lower value primary sorting, that involves dealing with a lot of contaminated mixed waste. The robot arms that could help are mostly imported and priced for large factories, far beyond what most Indian facilities can afford.
 
 It's exciting because it's huge, and in India it's almost a green field. Conventionally, nobody looks at this space or even thinks about it, partly because there was no value in waste. Even that is set to change. With the rise of the circular economy, I've seen incredible innovations creating real value, and even wealth, from waste.
 

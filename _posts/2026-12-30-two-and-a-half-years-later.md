@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "Two and a Half Years Later: How I Ended Up Building Robots for Waste"
+title: "Two and a Half Years Later: From Semiconductors to Waste Management"
 slug: two-and-a-half-years-later
 date: 2026-12-30T18:00:00.000+05:30
 categories: reflections
@@ -15,7 +15,7 @@ This post has been a long time coming. It's a bit about my personal journey thro
 
 ## Why I moved back
 
-I graduated from NTU Singapore after a packed, overloaded four years, having taken on as much as I could for the want of learning everything. Highlights included an internship all the way in Silicon Valley and undergraduate research in quantum photonics.
+I graduated from NTU Singapore after a packed, overloaded four years, having taken on as much as I could for the want of learning everything. Highlights included an internship all the way in Silicon Valley, undergraduate research in quantum photonics, and being the president of the ballroom dancing club.
 
 Then I made a very unconventional choice: a post-graduation gap year, and a move back home to Bengaluru.
 
@@ -73,11 +73,11 @@ It's exciting because it's huge, and in India it's almost a green field. Convent
 
 I'm building this at Hephabots Robotics: a low-cost robot arm, made in India without expensive imported actuators, with dry waste sorting as its first job. I've done the groundwork:
 
-- Market research across the ecosystem
-- Mechanical prototyping, and a benchtop prototype that behaved the way our models said it would
-- Time on sorting lines at material recovery facilities in Kerala and North India, to see what it will take to deploy
-- A signed letter of intent from a waste management company to work with my startup
-- A strong network and support system around me
+* Market research across the ecosystem
+* Mechanical prototyping, and a benchtop prototype that behaved the way our models said it would
+* Time on sorting lines at material recovery facilities in Kerala and North India, to see what it will take to deploy
+* A signed letter of intent from a waste management company to work with my startup
+* A strong network and support system around me
 
 In January I start building the first pilot arm, and I'm applying for grants to take it further.
 
@@ -91,7 +91,7 @@ There's a lot I skipped over, but I wanted to write this to share what's been ha
 
 Do reach out if you'd like to chat more about my work. Cheers!
 
----
+- - -
 
 If you've read this far, do support and share [this article's LinkedIn post](https://lnkd.in/p/gNenmZ9K), so it may reach more people.
 
